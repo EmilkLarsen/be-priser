@@ -1,12 +1,12 @@
 {
- "date": "2026-12-09",
+ "date": "2026-12-10",
  "chains": {
   "brico_be": {
-   "products": 198141,
+   "products": 203318,
    "price_changes": 230,
    "suspicious_changes": 0,
    "expired": 0,
-   "seconds": 18033.8
+   "seconds": 18209.0
   }
  }
 }
