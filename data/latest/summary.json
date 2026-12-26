@@ -3,11 +3,11 @@
  "total_rows": 321492,
  "chains": {
   "brico_be": {
-   "products": 202,
+   "products": 338,
    "price_changes": 0,
    "suspicious_changes": 0,
    "expired": 0,
-   "seconds": 18048.8
+   "seconds": 18012.8
   }
  }
 }
