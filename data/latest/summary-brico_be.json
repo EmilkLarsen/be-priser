@@ -2,8 +2,11 @@
  "date": "2026-12-26",
  "chains": {
   "brico_be": {
-   "error": "collapse guard: 5742 rows vs 321491 before",
-   "kept_previous": true
+   "products": 84,
+   "price_changes": 0,
+   "suspicious_changes": 0,
+   "expired": 0,
+   "seconds": 18076.7
   }
  }
 }
