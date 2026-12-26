@@ -3,11 +3,8 @@
  "total_rows": 321491,
  "chains": {
   "brico_be": {
-   "products": 5742,
-   "price_changes": 1,
-   "suspicious_changes": 0,
-   "expired": 0,
-   "seconds": 18010.2
+   "error": "collapse guard: 5742 rows vs 321491 before",
+   "kept_previous": true
   }
  }
 }
