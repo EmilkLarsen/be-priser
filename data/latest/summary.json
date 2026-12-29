@@ -1,13 +1,13 @@
 {
  "date": "2026-12-29",
- "total_rows": 321566,
+ "total_rows": 321613,
  "chains": {
   "brico_be": {
-   "products": 1644,
+   "products": 1729,
    "price_changes": 0,
    "suspicious_changes": 0,
    "expired": 0,
-   "seconds": 18060.5
+   "seconds": 18164.3
   }
  }
 }
